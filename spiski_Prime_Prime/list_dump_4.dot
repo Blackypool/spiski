@@ -1,0 +1,65 @@
+digraph
+{
+rankdir=LR;
+nodesep=0.4;
+ranksep=1.0;
+  node [shape = "star", style = "filled",                 fillcolor = "#dc143c", fontcolor = "#ffffffff"];
+  labelloc="t";
+  label="HEAD: 4\nTAIL: 1\nCAPACITY: 20\nSIZE: 4\nFREE: 5\nдобавили 75 в голову/ через цикл/";
+   case_0  [label = " i = 0 | val = 0 |   {Tail = 1 | Head = 4}", shape = "rectangle", style = "rounded",                 style = "filled", fillcolor = "#00FFFF", fontcolor = "#000000", shape = Mrecord];
+   case_1  [label = " i = 1 | val = 9 |   {prev = 2 | next = 0}", shape = "rectangle", style = "rounded",                 style = "filled", fillcolor = "#9a9ffaff", fontcolor = "#000000", shape = Mrecord];
+   case_2  [label = " i = 2 | val = 23 |   {prev = 3 | next = 1}", shape = "rectangle", style = "rounded",                 style = "filled", fillcolor = "#9a9ffaff", fontcolor = "#000000", shape = Mrecord];
+   case_3  [label = " i = 3 | val = 54 |   {prev = 4 | next = 2}", shape = "rectangle", style = "rounded",                 style = "filled", fillcolor = "#9a9ffaff", fontcolor = "#000000", shape = Mrecord];
+   case_4  [label = " i = 4 | val = 75 |   {prev = 0 | next = 3}", shape = "rectangle", style = "rounded",                 style = "filled", fillcolor = "#9a9ffaff", fontcolor = "#000000", shape = Mrecord];
+   case_5  [label = " i = 5 | val = 666 |   {prev = -1 | next = 6}", shape = "rectangle", style = "rounded",                 style = "filled", fillcolor = "#7FFFD4", fontcolor = "#000000", shape = Mrecord];
+   case_6  [label = " i = 6 | val = 666 |   {prev = -1 | next = 7}", shape = "rectangle", style = "rounded",                 style = "filled", fillcolor = "#7FFFD4", fontcolor = "#000000", shape = Mrecord];
+   case_7  [label = " i = 7 | val = 666 |   {prev = -1 | next = 8}", shape = "rectangle", style = "rounded",                 style = "filled", fillcolor = "#7FFFD4", fontcolor = "#000000", shape = Mrecord];
+   case_8  [label = " i = 8 | val = 666 |   {prev = -1 | next = 9}", shape = "rectangle", style = "rounded",                 style = "filled", fillcolor = "#7FFFD4", fontcolor = "#000000", shape = Mrecord];
+   case_9  [label = " i = 9 | val = 666 |   {prev = -1 | next = 10}", shape = "rectangle", style = "rounded",                 style = "filled", fillcolor = "#7FFFD4", fontcolor = "#000000", shape = Mrecord];
+   case_10  [label = " i = 10 | val = 666 |   {prev = -1 | next = 11}", shape = "rectangle", style = "rounded",                 style = "filled", fillcolor = "#7FFFD4", fontcolor = "#000000", shape = Mrecord];
+   case_11  [label = " i = 11 | val = 666 |   {prev = -1 | next = 12}", shape = "rectangle", style = "rounded",                 style = "filled", fillcolor = "#7FFFD4", fontcolor = "#000000", shape = Mrecord];
+   case_12  [label = " i = 12 | val = 666 |   {prev = -1 | next = 13}", shape = "rectangle", style = "rounded",                 style = "filled", fillcolor = "#7FFFD4", fontcolor = "#000000", shape = Mrecord];
+   case_13  [label = " i = 13 | val = 666 |   {prev = -1 | next = 14}", shape = "rectangle", style = "rounded",                 style = "filled", fillcolor = "#7FFFD4", fontcolor = "#000000", shape = Mrecord];
+   case_14  [label = " i = 14 | val = 666 |   {prev = -1 | next = 15}", shape = "rectangle", style = "rounded",                 style = "filled", fillcolor = "#7FFFD4", fontcolor = "#000000", shape = Mrecord];
+   case_15  [label = " i = 15 | val = 666 |   {prev = -1 | next = 16}", shape = "rectangle", style = "rounded",                 style = "filled", fillcolor = "#7FFFD4", fontcolor = "#000000", shape = Mrecord];
+   case_16  [label = " i = 16 | val = 666 |   {prev = -1 | next = 17}", shape = "rectangle", style = "rounded",                 style = "filled", fillcolor = "#7FFFD4", fontcolor = "#000000", shape = Mrecord];
+   case_17  [label = " i = 17 | val = 666 |   {prev = -1 | next = 18}", shape = "rectangle", style = "rounded",                 style = "filled", fillcolor = "#7FFFD4", fontcolor = "#000000", shape = Mrecord];
+   case_18  [label = " i = 18 | val = 666 |   {prev = -1 | next = 19}", shape = "rectangle", style = "rounded",                 style = "filled", fillcolor = "#7FFFD4", fontcolor = "#000000", shape = Mrecord];
+   case_19  [label = " i = 19 | val = 666 |   {prev = -1 | next = 0}", shape = "rectangle", style = "rounded",                 style = "filled", fillcolor = "#7FFFD4", fontcolor = "#000000", shape = Mrecord];
+
+
+   {edge[style = "invis", weight = 100000];
+   case_0->case_1;
+   case_1->case_2;
+   case_2->case_3;
+   case_3->case_4;
+   case_4->case_5;
+   case_5->case_6;
+   case_6->case_7;
+   case_7->case_8;
+   case_8->case_9;
+   case_9->case_10;
+   case_10->case_11;
+   case_11->case_12;
+   case_12->case_13;
+   case_13->case_14;
+   case_14->case_15;
+   case_15->case_16;
+   case_16->case_17;
+   case_17->case_18;
+   case_18->case_19;
+   }
+   case_666  [label = "POISON", shape = "rectangle", style = "filled", fillcolor = "#000080", fontcolor = "#ffffff"];
+
+    FREE [shape = "diamond", style = "filled", fillcolor = "#48D1CC"]
+   case_0->case_4[color = "#00FFFF", label = "HEAD", penwidth=3.0, weight = 10];
+   case_0->case_1[color = "#00FFFF", label = "TAIL", penwidth=3.0, weight = 10];
+   case_1->case_2[color = "#FF0000", weight = 10];
+   case_2->case_3[color = "#FF0000", weight = 10];
+   case_2->case_1[color = "#0000FF", weight = 10];
+   case_3->case_4[color = "#FF0000", weight = 10];
+   case_3->case_2[color = "#0000FF", weight = 10];
+   case_4->case_3[color = "#0000FF", weight = 10];
+FREE->case_5[color = "#48D1CC",  penwidth=3.0, weight = 10];
+
+}

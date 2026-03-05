@@ -1,0 +1,37 @@
+digraph
+{
+rankdir=LR;
+nodesep=0.4;
+ranksep=1.0;
+  node [shape = "star", style = "filled",                 fillcolor = "#dc143c", fontcolor = "#ffffffff"];
+  labelloc="t";
+  label="добавили 312 в хвост
+HEAD: 0x603000001c30 = [23]
+TAIL: 0x603000001c90 = [312]
+SIZE: 4";
+   case_0x603000001c30  [label = "val = 23 |   {prev = 0x603000001c90 | next = 0x603000001c00}", shape = "rectangle", style = "rounded",         style = "filled", fillcolor = "#7FFFD4", fontcolor = "#000000", shape = Mrecord];
+   case_0x603000001c00  [label = "val = 52 |   {prev = 0x603000001c30 | next = 0x603000001c60}", shape = "rectangle", style = "rounded",             style = "filled", fillcolor = "#7FFFD4", fontcolor = "#000000", shape = Mrecord];
+   case_0x603000001c60  [label = "val = 313 |   {prev = 0x603000001c00 | next = 0x603000001c90}", shape = "rectangle", style = "rounded",             style = "filled", fillcolor = "#7FFFD4", fontcolor = "#000000", shape = Mrecord];
+   case_0x603000001c90  [label = "val = 312 |   {prev = 0x603000001c60 | next = 0x603000001c30}", shape = "rectangle", style = "rounded",             style = "filled", fillcolor = "#7FFFD4", fontcolor = "#000000", shape = Mrecord];
+
+
+   {edge[style = "invis", weight = 100000];
+   case_0x603000001c00->case_0x603000001c60;
+   case_0x603000001c60->case_0x603000001c00;
+   case_0x603000001c60->case_0x603000001c90;
+   case_0x603000001c90->case_0x603000001c60;
+   case_0x603000001c90->case_0x603000001c30;
+   case_0x603000001c30->case_0x603000001c90;
+   }
+   case_111  [label = "HEAD", shape = "rectangle", style = "filled", fillcolor = "#000080", fontcolor = "#ffffff"];
+   case_111->case_0x603000001c30[color = "#0000FF", weight = 10];
+   case_222  [label = "TAIL", shape = "rectangle", style = "filled", fillcolor = "#000080", fontcolor = "#ffffff"];
+   case_222->case_0x603000001c90[color = "#0000FF", weight = 10];
+   case_0x603000001c00->case_0x603000001c60[color = "#0000FF", weight = 10];
+   case_0x603000001c60->case_0x603000001c00[color = "#0000FF", weight = 10];
+   case_0x603000001c60->case_0x603000001c90[color = "#0000FF", weight = 10];
+   case_0x603000001c90->case_0x603000001c60[color = "#0000FF", weight = 10];
+   case_0x603000001c90->case_0x603000001c30[color = "#0000FF", weight = 10];
+   case_0x603000001c30->case_0x603000001c90[color = "#0000FF", weight = 10];
+
+}
